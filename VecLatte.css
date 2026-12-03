@@ -350,7 +350,7 @@
 
 /* Other */
 body.skin-vector .mw-logo-wordmark[src$="MoegirlPedia-Title-green.svg"] {
-	filter: hue-rotate(62deg) saturate(52%) brightness(106%);
+	filter: hue-rotate(62deg) saturate(52%);
 }
 
 body.skin-vector .mw-echo-ui-notificationItemWidget:hover {
