@@ -550,6 +550,11 @@ body:not(.skin-vector) .n-base-selection {
 }
 
 /* Tag */
+body:not(.skin-vector) .n-tag {
+	--n-color: var(--theme-background-color);
+	--n-text-color: var(--theme-text-color);
+}
+
 body:not(.skin-vector) div[class^="n-tag"][class*="-psc"] {
 	--n-border: 1px solid rgba(var(--theme-accent-color--rgb), 0.3);
 	--n-color: rgba(var(--theme-accent-color--rgb), 0.1);
@@ -712,6 +717,10 @@ body:not(.skin-vector) .moe-ach .l3-nav.on {
 body:not(.skin-vector) .n-heatmap .n-heatmap-color-indicator__cell,
 body:not(.skin-vector) .n-heatmap .n-heatmap-rect {
 	filter: hue-rotate(58deg);
+}
+
+body:not(.skin-vector) .search-hot-topics-list .hot-rank.is-top {
+	color: var(--theme-secondary-color) !important;
 }
 
 body:not(.skin-vector) .sidenav-header-title img[src$="MoegirlPedia-Title-green.svg"] {
