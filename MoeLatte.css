@@ -549,6 +549,13 @@ body:not(.skin-vector) .n-base-selection {
 	--n-box-shadow-focus: 0 0 0 2px rgba(var(--theme-secondary-color--rgb), 0.2);
 }
 
+/* Switch */
+body:not(.skin-vector) .n-switch {
+	--n-button-color: var(--theme-input-background-color);
+	--n-rail-color-active: var(--theme-secondary-color);
+	--n-box-shadow-focus: 0 0 0 2px rgba(var(--theme-secondary-color--rgb), 0.2);
+}
+
 /* Tag */
 body:not(.skin-vector) .n-tag {
 	--n-color: var(--theme-background-color);
@@ -870,6 +877,36 @@ body:not(.skin-vector) .level-tag[style*="rgb(237, 115, 115)"] {
 
 body:not(.skin-vector) .level-tag .cls-1 {
 	fill: var(--theme-background-color);
+}
+
+body:not(.skin-vector) .ration-badge[style*="rgb(204, 204, 204)"] {
+	color: var(--theme-empty-color) !important;
+	background-color: color-mix(in srgb, var(--theme-empty-color) 16%, transparent 84%) !important;
+}
+
+body:not(.skin-vector) .ration-badge[style*="rgb(37, 180, 73)"] {
+	color: var(--theme-success-color) !important;
+	background-color: color-mix(in srgb, var(--theme-success-color) 16%, transparent 84%) !important;
+}
+
+body:not(.skin-vector) .ration-badge[style*="rgb(124, 210, 77)"] {
+	color: var(--theme-info-color) !important;
+	background-color: color-mix(in srgb, var(--theme-info-color) 16%, transparent 84%) !important;
+}
+
+body:not(.skin-vector) .ration-badge[style*="rgb(255, 147, 75)"] {
+	color: var(--theme-warn-color) !important;
+	background-color: color-mix(in srgb, var(--theme-warn-color) 16%, transparent 84%) !important;
+}
+
+body:not(.skin-vector) .ration-badge[style*="rgb(245, 110, 51)"] {
+	color: var(--theme-danger-color) !important;
+	background-color: color-mix(in srgb, var(--theme-danger-color) 16%, transparent 84%) !important;
+}
+
+body:not(.skin-vector) .ration-badge[style*="rgb(237, 115, 115)"] {
+	color: var(--theme-danger-color--active) !important;
+	background-color: color-mix(in srgb, var(--theme-danger-color--active) 16%, transparent 84%) !important;
 }
 
 body:not(.skin-vector) [text~="#18a058"] {
